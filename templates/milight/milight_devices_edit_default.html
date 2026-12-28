@@ -29,12 +29,12 @@
 
  <div class="form-group">
   <label class="col-lg-3 control-label">
-   Protocol:
+   <#LANG_MILIGHT_PROTOCOL#>
   </label>
   <div class="col-lg-4">
    <select name="protocol" id="protocol" class="form-control">
-    <option value="0">Old (V1)</option>
-    <option value="6"[#if PROTOCOL="6"#] selected[#endif#]>New (V6)</option>
+    <option value="0"><#LANG_MILIGHT_PROTOCOL_V1#></option>
+    <option value="6"[#if PROTOCOL="6"#] selected[#endif#]><#LANG_MILIGHT_PROTOCOL_V6#></option>
    </select>
   </div>
  </div>
@@ -42,7 +42,7 @@
 <!-- ZONE (varchar) -->
 <div class="form-group">
  <label class="col-lg-3 control-label"[#if ERR_ZONE#] style="color:red;font-weight:bold"[#endif#]>
- Zone/Channel:
+ <#LANG_MILIGHT_ZONE_CHANNEL#>
  </label>
  <div class="col-lg-4">
   <select name="zone" class="form-control">
@@ -60,19 +60,19 @@
  </label>
  <div class="col-lg-4">
   <select name="device_type" class="form-control">
-   <option value="0">White</option>
+   <option value="0"><#LANG_MILIGHT_TYPE_WHITE#></option>
    <option value="1"[#if DEVICE_TYPE="1"#] selected[#endif#]>RGBW</option>
    <option value="2"[#if DEVICE_TYPE="2"#] selected[#endif#]>RGBWW</option>
-   <option value="3"[#if DEVICE_TYPE="3"#] selected[#endif#]>Bridge</option>
+   <option value="3"[#if DEVICE_TYPE="3"#] selected[#endif#]><#LANG_MILIGHT_TYPE_BRIDGE#></option>
   </select>
   </div>
 </div>
 <div class="form-group">
         <div class="col-lg-offset-3 col-lg-4">
  [#if ID!=""#]
- <button type="submit" name="subm" value="Submit" class="btn btn-primary"><#LANG_SUBMIT#></button>
+ <button type="submit" name="subm" value="<#LANG_SUBMIT#>" class="btn btn-primary"><#LANG_SUBMIT#></button>
  [#else ID#]
- <button type="submit" name="subm" value="Add" class="btn btn-primary"><#LANG_ADD#></button>
+ <button type="submit" name="subm" value="<#LANG_ADD#>" class="btn btn-primary"><#LANG_ADD#></button>
  [#endif ID#]
  <a href="?data_source=<#DATA_SOURCE#>" class="btn btn-default "><#LANG_CANCEL#></a>
 <input type="hidden" name="id" value="<#ID#>">
